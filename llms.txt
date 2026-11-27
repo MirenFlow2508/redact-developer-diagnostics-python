@@ -1,0 +1,19 @@
+# redact-developer-diagnostics-python
+
+> A typed Python service that redacts developer diagnostic PDFs before archive.
+
+## What this repository proves
+
+User outcome: Redacts a diagnostic PDF at the archive decision boundary with typed models and a focused test.
+Use case: developer diagnostics archive
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `pdf.redact`
+
+Infrai capabilities used: pdf.redact, pdf.job.get
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_pii_archive_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
